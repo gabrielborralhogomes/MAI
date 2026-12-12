@@ -150,14 +150,14 @@ A plataforma implementa um modelo de preços dinâmico baseado em uso real:
 
 ---
 
-## 👤 Author
+## 👤 Autor
 
 **Gabriel Paulino**
 - GitHub: [@gabrielborralhogomes](https://github.com/gabrielborralhogomes)
 - LinkedIn: [gabrielborralho](https://www.linkedin.com/in/gabrielborralho)
-- Email: gabrielborralho98@gmail.com
+- E-mail: gabrielborralho98@gmail.com
 
 ---
 
-> *Este projeto é proprietário. Este repositório serve apenas como referência de portfólio.*
-> *This project is proprietary. This repository serves as a portfolio reference only.*
+> *Este projeto é proprietário e este repositório serve apenas como referência de portfólio. Detalhes críticos de arquitetura e implementação foram omitidos para proteger a propriedade intelectual do sistema.*
+> *This project is proprietary, and this repository serves as a portfolio reference only. Critical architectural and implementation details have been omitted to protect the system's intellectual property.*
